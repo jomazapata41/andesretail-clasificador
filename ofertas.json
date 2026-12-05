@@ -1,0 +1,22 @@
+{
+  "1": {
+    "nombre": "Ocasionales de bajo gasto",
+    "oferta": "Recordatorio de recompra con envío bonificado sujeto a compra mínima."
+  },
+  "2": {
+    "nombre": "Compradores recientes de bajo gasto",
+    "oferta": "Sugerir un complemento del producto adquirido después de su entrega."
+  },
+  "3": {
+    "nombre": "Clientes por reactivar",
+    "oferta": "Preguntar por el motivo de la inactividad y probar un incentivo de regreso."
+  },
+  "4": {
+    "nombre": "Compradores habituales",
+    "oferta": "Ofrecer puntos por recurrencia y paquetes de su categoría favorita."
+  },
+  "5": {
+    "nombre": "Clientes de alto valor",
+    "oferta": "Ofrecer acceso anticipado y atención preferente."
+  }
+}
